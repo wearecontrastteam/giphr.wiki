@@ -53,6 +53,56 @@ GiphTimeline creates many Giphs
 
 ## Backend
 
+#### Controllers
+
 [app/Http/Controllers/ProfileController.php](https://github.com/wearecontrastteam/giphr/tree/master/app/Http/Controllers/ProfileController.php)
 
 [app/Http/Controllers/TimelineController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/TimelineController.php)
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/GiphController.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/UserController.php
+
+#### Migrations
+
+https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2014_10_12_000000_create_users_table.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125038_create_giphs_table.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125150_create_likes_table.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_12_01_115457_add_handle_to_users_table.php
+
+#### Models
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Giph.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Like.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/User.php
+
+https://www.twilio.com/blog/add-facebook-twitter-github-login-laravel-socialite
+
+#### Eloquent Resources
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Giph.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Like.php
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/User.php
+
+#### Middleware
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Middleware/Onboarded.php
+
+## Other notes
+
+Laravel Socialite integration:
+
+https://github.com/wearecontrastteam/giphr/blob/master/app/SocialIdentity.php: SocialIdentity model
+
+https://www.twilio.com/blog/add-facebook-twitter-github-login-laravel-socialite
+
+Giphy search is based on:
+
+https://codepen.io/Fortyseven/pen/GjVxLx
