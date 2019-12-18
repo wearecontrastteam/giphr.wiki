@@ -54,6 +54,10 @@
 
 [resources/views/timeline.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/timeline.blade.php): Timeline page
 
+[resources/views/profile/show.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/profile/show.blade.php): Show someone's profile page
+
+[resources/views/profile/edit.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/profile/edit.blade.php): Edit your profile page
+
 #### Vue files
 
 Setup
