@@ -1,3 +1,45 @@
+## Backend
+
+#### Controllers
+
+[app/Http/Controllers/ProfileController.php](https://github.com/wearecontrastteam/giphr/tree/master/app/Http/Controllers/ProfileController.php)
+
+[app/Http/Controllers/TimelineController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/TimelineController.php)
+
+[app/Http/Controllers/Api/GiphController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/GiphController.php)
+
+[app/Http/Controllers/Api/UserController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/UserController.php)
+
+#### Migrations
+
+[database/migrations/2014_10_12_000000_create_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2014_10_12_000000_create_users_table.php)
+
+[database/migrations/2014_10_12_000000_create_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125038_create_giphs_table.php)
+
+[database/migrations/2019_11_30_125150_create_likes_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125150_create_likes_table.php)
+
+[database/migrations/2019_12_01_115457_add_handle_to_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_12_01_115457_add_handle_to_users_table.php)
+
+#### Models
+
+[app/Giph.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Giph.php)
+
+[app/Like.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Like.php)
+
+[app/User.php](https://github.com/wearecontrastteam/giphr/blob/master/app/User.php)
+
+#### Eloquent Resources
+
+[app/Http/Resources/Giph.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Giph.php)
+
+[app/Http/Resources/Like.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Like.php)
+
+[app/Http/Resources/User.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/User.php)
+
+#### Middleware
+
+[app/Http/Middleware/Onboarded.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Middleware/Onboarded.php)
+
 ## Frontend
 
 #### Blade files
@@ -45,48 +87,6 @@ GiphTimeline creates many Giphs
 #### CSS
 
 [resources/sass/app.scss](https://github.com/wearecontrastteam/giphr/blob/master/resources/sass/app.scss)
-
-## Backend
-
-#### Controllers
-
-[app/Http/Controllers/ProfileController.php](https://github.com/wearecontrastteam/giphr/tree/master/app/Http/Controllers/ProfileController.php)
-
-[app/Http/Controllers/TimelineController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/TimelineController.php)
-
-[app/Http/Controllers/Api/GiphController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/GiphController.php)
-
-[app/Http/Controllers/Api/UserController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/UserController.php)
-
-#### Migrations
-
-[database/migrations/2014_10_12_000000_create_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2014_10_12_000000_create_users_table.php)
-
-[database/migrations/2014_10_12_000000_create_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125038_create_giphs_table.php)
-
-[database/migrations/2019_11_30_125150_create_likes_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125150_create_likes_table.php)
-
-[database/migrations/2019_12_01_115457_add_handle_to_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_12_01_115457_add_handle_to_users_table.php)
-
-#### Models
-
-[app/Giph.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Giph.php)
-
-[app/Like.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Like.php)
-
-[app/User.php](https://github.com/wearecontrastteam/giphr/blob/master/app/User.php)
-
-#### Eloquent Resources
-
-[app/Http/Resources/Giph.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Giph.php)
-
-[app/Http/Resources/Like.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Like.php)
-
-[app/Http/Resources/User.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/User.php)
-
-#### Middleware
-
-[app/Http/Middleware/Onboarded.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Middleware/Onboarded.php)
 
 ## Other notes
 
