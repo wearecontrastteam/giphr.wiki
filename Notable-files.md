@@ -81,8 +81,6 @@ https://github.com/wearecontrastteam/giphr/blob/master/app/Like.php
 
 https://github.com/wearecontrastteam/giphr/blob/master/app/User.php
 
-https://www.twilio.com/blog/add-facebook-twitter-github-login-laravel-socialite
-
 #### Eloquent Resources
 
 https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Giph.php
