@@ -2,20 +2,15 @@
 
 #### Blade files
 
-Layout
-[resources/views/layouts/app.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/layouts/app.blade.php)
+[resources/views/layouts/app.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/layouts/app.blade.php): Layout
 
-Nav
-[resources/views/partials/nav.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/partials/nav.blade.php)
+[resources/views/partials/nav.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/partials/nav.blade.php): Nav
 
-Welcome page
-[resources/views/welcome.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/welcome.blade.php)
+[resources/views/welcome.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/welcome.blade.php): Welcome page
 
-Login page
-[resources/views/auth/login.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/auth/login.blade.php)
+[resources/views/auth/login.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/auth/login.blade.php): Login page
 
-Timeline page
-[resources/views/timeline.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/timeline.blade.php)
+[resources/views/timeline.blade.php](https://github.com/wearecontrastteam/giphr/blob/master/resources/views/timeline.blade.php): Timeline page
 
 #### Vue files
 
@@ -59,45 +54,45 @@ GiphTimeline creates many Giphs
 
 [app/Http/Controllers/TimelineController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/TimelineController.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/GiphController.php
+[app/Http/Controllers/Api/GiphController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/GiphController.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/UserController.php
+[app/Http/Controllers/Api/UserController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/UserController.php)
 
 #### Migrations
 
-https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2014_10_12_000000_create_users_table.php
+[database/migrations/2014_10_12_000000_create_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2014_10_12_000000_create_users_table.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125038_create_giphs_table.php
+[database/migrations/2014_10_12_000000_create_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125038_create_giphs_table.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125150_create_likes_table.php
+[database/migrations/2019_11_30_125150_create_likes_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_11_30_125150_create_likes_table.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_12_01_115457_add_handle_to_users_table.php
+[database/migrations/2019_12_01_115457_add_handle_to_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2019_12_01_115457_add_handle_to_users_table.php)
 
 #### Models
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Giph.php
+[app/Giph.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Giph.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Like.php
+[app/Like.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Like.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/User.php
+[app/User.php](https://github.com/wearecontrastteam/giphr/blob/master/app/User.php)
 
 #### Eloquent Resources
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Giph.php
+[app/Http/Resources/Giph.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Giph.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Like.php
+[app/Http/Resources/Like.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Like.php)
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/User.php
+[app/Http/Resources/User.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/User.php)
 
 #### Middleware
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Middleware/Onboarded.php
+[app/Http/Middleware/Onboarded.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Middleware/Onboarded.php)
 
 ## Other notes
 
 Laravel Socialite integration:
 
-https://github.com/wearecontrastteam/giphr/blob/master/app/SocialIdentity.php: SocialIdentity model
+[app/SocialIdentity.php](https://github.com/wearecontrastteam/giphr/blob/master/app/SocialIdentity.php): SocialIdentity model
 
 https://www.twilio.com/blog/add-facebook-twitter-github-login-laravel-socialite
 
