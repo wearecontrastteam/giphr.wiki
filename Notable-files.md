@@ -1,15 +1,5 @@
 ## Backend
 
-#### Controllers
-
-[app/Http/Controllers/ProfileController.php](https://github.com/wearecontrastteam/giphr/tree/master/app/Http/Controllers/ProfileController.php)
-
-[app/Http/Controllers/TimelineController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/TimelineController.php)
-
-[app/Http/Controllers/Api/GiphController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/GiphController.php)
-
-[app/Http/Controllers/Api/UserController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/UserController.php)
-
 #### Migrations
 
 [database/migrations/2014_10_12_000000_create_users_table.php](https://github.com/wearecontrastteam/giphr/blob/master/database/migrations/2014_10_12_000000_create_users_table.php)
@@ -35,6 +25,16 @@
 [app/Http/Resources/Like.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/Like.php)
 
 [app/Http/Resources/User.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Resources/User.php)
+
+#### Controllers
+
+[app/Http/Controllers/ProfileController.php](https://github.com/wearecontrastteam/giphr/tree/master/app/Http/Controllers/ProfileController.php)
+
+[app/Http/Controllers/TimelineController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/TimelineController.php)
+
+[app/Http/Controllers/Api/GiphController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/GiphController.php)
+
+[app/Http/Controllers/Api/UserController.php](https://github.com/wearecontrastteam/giphr/blob/master/app/Http/Controllers/Api/UserController.php)
 
 #### Middleware
 
